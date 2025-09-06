@@ -49,8 +49,33 @@ AEON is a sophisticated multi-modal AI, integrating four specialized models to h
 
 **Small LLM (Large Language Model)**
 
+* _Function:_ The textual "brain" of the system.
+* _Capabilities:_ Processes, understands, summarizes, and generates human-like text. It is optimized for local performance, balancing power with efficiency.
+* _Model:_ [SmolLM2 360M by HuggingFace](https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct)
+
+
 **VLM (Vision-Language Model)**
+
+* _Function:_ The system's "eyes".
+* _Capabilities:_ Allows the AI to "see" and interpret images. By linking visual data with language, it can describe scenes, answer visual queries, and identify objects within pictures.
+* _Model:_ [SmolVLM 256M by HuggingFace](https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct)
 
 **Stable Diffusion (Image Generator)**
 
+* _Function:_  The creative "artist".
+* _Capabilities:_ Generates high-quality images from text prompts. It translates textual descriptions into unique visual art, giving the system a powerful creative output.
+* _Model:_ [Tiny-SD by Segmind](https://huggingface.co/segmind/tiny-sd)
+
 **Text Embedding (Transformer)**
+
+* _Function:_ The system's semantic engine.
+* _Capabilities:_ Converts text into numerical vectors that capture the semantic meaning and context of a query. This is a critical component for comprehension and information retrieval, allowing it to perform accurate web searches and enhance responses with external knowledge.
+* _Model:_ [All MiniLM L6 V2 by Sentence Transformers](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+
+---
+
+### How It Works: The CPU-First, Local Approach
+What truly sets AEON apart is its commitment to being accessible to everyone. It is specifically optimized for low-end PCs and CPU-only systems, eliminating the need for expensive, high-end GPUs.
+
+This is achieved through a unique technical stack that prioritizes maximum accessibility and performance.
+
